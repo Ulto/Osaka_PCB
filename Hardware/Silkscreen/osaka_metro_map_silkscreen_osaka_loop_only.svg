@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="300mm"
+   height="300mm"
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg281"
+   sodipodi:docname="osaka_metro_map_silkscreen_osaka_loop_only.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs281" />
+  <sodipodi:namedview
+     id="namedview281"
+     pagecolor="#6278d2"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.34660417"
+     inkscape:cx="216.38517"
+     inkscape:cy="553.94602"
+     inkscape:window-width="1600"
+     inkscape:window-height="930"
+     inkscape:window-x="1273"
+     inkscape:window-y="-6"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg281" />
+  <path
+     id="polyline1"
+     style="fill:none;stroke:#ffffff;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round"
+     d="M 165,20 H 127.83 L 107.08,40.75 H 99.25 L 80,60 v 9.95 37.17 37.17 37.18 l 6.11,6.11 v 28.53 l 26.28,26.28 7.61,7.61 h 26.41 37.18 l 7.61,-7.61 h 26.41 L 243.89,216.11 250,210 V 181.47 144.29 107.12 69.95 L 230.75,50.7 V 40.75 L 210,20 H 202.17 165" />
+</svg>
